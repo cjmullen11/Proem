@@ -7,7 +7,7 @@
 
 Proem is a lightweight personal portfolio website presenting my background, curriculum vitae, and technical projects. I am building it to keep my professional information accessible while practicing straightforward, maintainable web development.
 
-The name **Proem** comes from the Greek *prooimion*, meaning an introduction or preface—a fitting description of the website's purpose.
+The name **Proem** comes from the Greek *prooimion*, meaning an introduction or preface.
 
 ## Key Design Choices
 
